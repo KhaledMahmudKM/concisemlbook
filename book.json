@@ -4,10 +4,15 @@
   "year": "2026",
   "copyright": "© 2026 Khaled Mahmud",
   "version": "1.0",
-  "description": "A concise Introduction to Machine Learning.",
+  "description": "A Concise Introduction to Machine Learning.",
   "homeUrl": "https://khaledmahmudkm.github.io/stacks/",
+  "url": "https://khaledmahmudkm.github.io/ConciseMLBook/",
   "logo": "logo.svg",
   "math": true,
   "palette": "lagoon",
-  "_comment": "palette options are: moss, harbor, lagoon, sepia, clay"
+  "_comment": "palette options are: moss, harbor, lagoon, sepia, clay",
+  "stacks": {
+    "type": "book",
+    "summary":"A concise introduction to machine learning."
+  }
 }
